@@ -1,0 +1,316 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* =====================================================================
+   Dirty White & Masterpiece Red — Physical Matte Gallery Studio
+   Zero glassmorphism, zero backdrop blur, zero AI neon gradients.
+   ===================================================================== */
+
+:root {
+  /* Day Mode — Dirty White Gallery Plaster & Masterpiece Venetian Red */
+  --wall-hall: #eae4d9;
+  --wall-study: #e1dbd0;
+  --wall-rack: #ece6dc;
+  --wall-control: #e2dcd1;
+  --wall-den: #d7cbc0;
+  --wall-desk: #e4ded3;
+  --wall-trophy: #eae4d9;
+  --wall-edge-shadow: rgba(27, 23, 21, 0.09);
+
+  /* Rich walnut/mahogany wainscoting */
+  --wood-base: #7c513e;
+  --wood-seam: #4d3023;
+  --wood-lip: #976750;
+  --wood-trim: #3e251b;
+
+  /* Architectural painted molding divider */
+  --molding-top: #f7f3ec;
+  --molding-mid: #ded7ca;
+  --molding-bot: #bfb6a7;
+
+  /* Opaque dirty-white matte hardware surfaces */
+  --surface-card: #f5f1e9;
+  --surface-well: #e8e2d7;
+  --surface-key: #faf7f2;
+  --surface-metal: #d8d0c3;
+  --border-card: #cec6b8;
+  --border-inner: #c9c0b1;
+  --border-dashed: #bab0a0;
+
+  /* Masterpiece Red (Venetian / oxblood gallery crimson) */
+  --accent: #9e1f28;
+  --accent-deep: #7a151c;
+  --accent-soft: #f0dfe0;
+  --accent-solid-text: #faf6f1;
+  --secondary: #5c4b44;
+
+  /* Espresso-charcoal editorial ink */
+  --ink: #1a1615;
+  --ink-muted: #4f4743;
+  --ink-soft: #756b65;
+  --heading-muted: #a69c90;
+
+  --shadow-card: 0 18px 34px -10px rgba(34, 24, 20, 0.16), 0 4px 10px -2px rgba(34, 24, 20, 0.08);
+  --shadow-tray: 0 12px 26px -6px rgba(34, 24, 20, 0.2), 0 2px 6px rgba(34, 24, 20, 0.09);
+  --shadow-btn: 0 4px 9px -2px rgba(34, 24, 20, 0.15), inset 0 1px 0 #ffffff;
+  --shadow-btn-active: inset 0 2px 4px rgba(34, 24, 20, 0.18);
+  --shadow-well: inset 0 2px 6px rgba(34, 24, 20, 0.08), inset 0 0 0 1px rgba(255, 255, 255, 0.52);
+
+  --rib-line: rgba(138, 126, 112, 0.16);
+  --bolt-color: #bfb5a6;
+  --contact-shadow: rgba(34, 24, 20, 0.34);
+
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+.dark {
+  /* Night Mode — Deep Matte Charcoal Studio & Masterpiece Crimson Red */
+  --wall-hall: #1d1a1a;
+  --wall-study: #171516;
+  --wall-rack: #1d1a1a;
+  --wall-control: #191617;
+  --wall-den: #231c1a;
+  --wall-desk: #181516;
+  --wall-trophy: #1d1a1a;
+  --wall-edge-shadow: rgba(0, 0, 0, 0.44);
+
+  --wood-base: #3e2721;
+  --wood-seam: #211310;
+  --wood-lip: #52342c;
+  --wood-trim: #1d110e;
+
+  --molding-top: #382e2d;
+  --molding-mid: #282221;
+  --molding-bot: #120f0f;
+
+  --surface-card: #131111;
+  --surface-well: #1a1717;
+  --surface-key: #201c1c;
+  --surface-metal: #2d2525;
+  --border-card: #382f2e;
+  --border-inner: #2e2625;
+  --border-dashed: #453a38;
+
+  --accent: #d43843;
+  --accent-deep: #ad2730;
+  --accent-soft: #2e191b;
+  --accent-solid-text: #faf6f1;
+  --secondary: #b8a99e;
+
+  --ink: #ede7dd;
+  --ink-muted: #b5aba0;
+  --ink-soft: #8a7f75;
+  --heading-muted: #5c534e;
+
+  --shadow-card: 0 22px 42px -12px rgba(0, 0, 0, 0.65), 0 4px 12px -2px rgba(0, 0, 0, 0.44);
+  --shadow-tray: 0 14px 30px -6px rgba(0, 0, 0, 0.66), 0 2px 8px rgba(0, 0, 0, 0.44);
+  --shadow-btn: 0 4px 10px -2px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(237, 231, 221, 0.08);
+  --shadow-btn-active: inset 0 2px 5px rgba(0, 0, 0, 0.62);
+  --shadow-well: inset 0 2px 7px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(237, 231, 221, 0.03);
+
+  --rib-line: rgba(237, 231, 221, 0.032);
+  --bolt-color: #3a302f;
+  --contact-shadow: rgba(0, 0, 0, 0.66);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-body);
+  background-color: var(--wall-hall);
+  color: var(--ink);
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--wall-hall);
+  color: var(--ink);
+  overflow-x: clip;
+  transition: background-color 280ms ease, color 280ms ease;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.room-wall-shadow {
+  box-shadow: inset 0 16px 36px -18px var(--wall-edge-shadow),
+    inset 0 -16px 36px -18px var(--wall-edge-shadow);
+}
+
+/* Solid mahogany wainscoting with crisp red top pinhole rail accent */
+.studio-wainscot {
+  background-color: var(--wood-base);
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--wood-base) 0px,
+    var(--wood-base) 138px,
+    var(--wood-seam) 138px,
+    var(--wood-seam) 140px
+  );
+  border-top: 6px solid var(--wood-lip);
+  box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Thick matte painted room molding divider with subtle red pinstripe */
+.studio-molding-bar {
+  height: 26px;
+  background-color: var(--molding-mid);
+  border-top: 4px solid var(--molding-top);
+  border-bottom: 5px solid var(--molding-bot);
+  position: relative;
+  box-shadow: 0 6px 14px -4px rgba(0, 0, 0, 0.16);
+}
+
+.studio-molding-bar::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 2px;
+  background-color: var(--accent);
+  opacity: 0.72;
+}
+
+/* Opaque dirty-white matte hardware panels */
+.tactile-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-card);
+  box-shadow: var(--shadow-card);
+  position: relative;
+}
+
+.tactile-card-ribbed {
+  background-color: var(--surface-card);
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent 0px,
+    transparent 5px,
+    var(--rib-line) 5px,
+    var(--rib-line) 6px
+  );
+  border: 1px solid var(--border-card);
+  box-shadow: var(--shadow-card);
+  position: relative;
+}
+
+.tactile-well {
+  background-color: var(--surface-well);
+  border: 1px solid var(--border-inner);
+  box-shadow: var(--shadow-well);
+}
+
+.tactile-nav-tray {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-card);
+  box-shadow: var(--shadow-tray);
+}
+
+.tactile-btn {
+  background-color: var(--surface-key);
+  border: 1px solid var(--border-card);
+  box-shadow: var(--shadow-btn);
+  color: var(--ink);
+  transition: transform 150ms ease, border-color 150ms ease, background-color 150ms ease, color 150ms ease;
+}
+
+.tactile-btn:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.tactile-btn:active {
+  transform: translateY(1px);
+  box-shadow: var(--shadow-btn-active);
+}
+
+.tactile-btn-accent {
+  background-color: var(--accent);
+  border: 1px solid var(--accent-deep);
+  color: var(--accent-solid-text);
+  box-shadow: 0 5px 12px -3px rgba(158, 31, 40, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  transition: transform 150ms ease, background-color 150ms ease;
+}
+
+.tactile-btn-accent:hover {
+  background-color: var(--accent-deep);
+  transform: translateY(-1px);
+}
+
+.tactile-btn-accent:active {
+  transform: translateY(1px);
+  box-shadow: var(--shadow-btn-active);
+}
+
+.tactile-key {
+  background-color: var(--surface-key);
+  border: 1px solid var(--border-card);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  color: var(--ink);
+  transition: transform 140ms ease, border-color 140ms ease, color 140ms ease, background-color 140ms ease;
+}
+
+.dark .tactile-key {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(237, 231, 221, 0.06);
+}
+
+.tactile-key:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.tactile-key-active {
+  background-color: var(--accent);
+  border-color: var(--accent-deep);
+  color: var(--accent-solid-text);
+}
+
+.studio-speech {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-card);
+  box-shadow: var(--shadow-tray);
+  color: var(--ink-muted);
+}
+
+.panel-bolt {
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  background-color: var(--bolt-color);
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.25);
+}
+
+@keyframes dotPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.status-dot-live {
+  background-color: var(--accent);
+  animation: dotPulse 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .status-dot-live {
+    animation: none;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

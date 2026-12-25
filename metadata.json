@@ -1,0 +1,6 @@
+{
+  "name": "Vinayak Acharya — Personal Studio",
+  "description": "Personal developer studio of Vinayak Acharya, a Computer Science student at MUET building backend systems with Python, FastAPI, and AI automation with n8n.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

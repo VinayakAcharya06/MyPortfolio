@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#1A1615" />
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="#F5F1E9" />
+  <rect x="4" y="4" width="56" height="10" rx="5" fill="#9E1F28" />
+  <rect x="4" y="9" width="56" height="5" fill="#9E1F28" />
+  <text
+    x="32"
+    y="45"
+    text-anchor="middle"
+    font-family="'Bricolage Grotesque', system-ui, -apple-system, sans-serif"
+    font-weight="700"
+    font-size="28"
+    letter-spacing="-1.5"
+    fill="#1A1615"
+  >
+    <tspan fill="#9E1F28">V</tspan><tspan>A</tspan>
+  </text>
+</svg>
